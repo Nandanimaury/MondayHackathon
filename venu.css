@@ -1,0 +1,13 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+header{
+    background-image: url(Start\ -\ Copy.jpg);
+    text-align: center;
+    height: 150px;
+    font-size: 50px;
+    box-shadow: 5px blueviolet;
+    border: blue;
+
+}

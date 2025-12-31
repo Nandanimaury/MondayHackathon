@@ -1,0 +1,71 @@
+
+
+
+  body {
+    /* background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8S34W5B-JTt5jnwG04pADOSGovsQi3oh-Lw&s); */
+    background-image: url(Start\ -\ Copy.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-right: 200px;
+    margin-left: 200px;
+    border: 5px solid blue;
+}
+
+
+.input-field
+{
+    width: 400px;
+    height: 40px;
+    margin-top: 20px;
+    padding-left: 10px;
+    padding-right: 10px;
+    border: 1px solid #e80c0c;
+    border-radius: 14px;
+    outline: none;
+    
+}
+.textarea-field
+{
+  height:150px;
+  padding-top: 10px;
+  
+    
+}
+.btn
+{
+    border-radius: 20px;
+    color: #7d0606;
+    margin-top: 18px;
+    padding: 10px;
+    font-size: 12px; 
+    width: 134px;
+    background-color:aqua;
+}
+
+h1{
+    font-style: italic;
+    color: yellow;
+    text-align: center;
+   
+    
+}
+
+.row-direction {
+
+    display: flex;
+    flex-direction: column;
+    margin-left: 200px;
+    margin-right: 200px;
+    
+    
+                                                                                          
+}
+
+.contact {
+    
+    
+    
+    
+
+
+}  

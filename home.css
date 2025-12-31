@@ -1,0 +1,19 @@
+* {
+    margin: 0;
+    padding: 0;
+    
+    
+
+}
+#navbar {
+    display: flex;
+    justify-content: space-evenly;
+    height: 50px;
+    align-items: center;
+    background-color: rgb(15, 205, 142);
+    margin-right: 0px;
+}
+#img {
+    background-size: cover;
+    overflow: hidden;
+}

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table</title>
+ </head>
+ <body>
+  <h1>Table</h1>
+   <table  border="1" cellspacing="0" cellpadding="5" width="400" hight="200">
+    <thead>
+     <tr class="table-success">
+       <th>Student</th>
+       <th>Art</th>
+       <th>sports</th>
+      </tr>
+    </thead>
+    <tbody>
+     <tr>
+       <td class="table-danger">Umang</td>
+       <td>80</td>
+       <td class="table-danger">94</td>
+     </tr> 
+     <tr>
+       <td>Harsh</td>
+       <td>82</td>
+       <td>50</td>
+      </tr> 
+      <tr>
+       <td colspan="3">Both the student have passed the exams.</td>
+      </tr>
+    </tbody>
+   </table>
+   
+   <br>
+      <h1>Form</h1>
+      <form>
+        <input type="text" class="input-field" placeholder="your Name">
+       <input type="text" class="input-field" placeholder="your Email">
+        <input type="text" class="input-field" placeholder="password "></form>
+
+        <input type="radio" name="gender" value="male"/> male
+        <input type="radio" name="gender" value="female"/> female
+        <input type="radio" name="gender" value="other"/> Other <br/>
+
+        <input type="checkbox" name="interest" value="circket"/> Circket
+        <input type="checkbox" name="interest" value="football"/> Football
+        <input type="checkbox" name="interest" value="basketball"/> Basketbakll
+        <input type="checkbox" name="interest" value="chess"/> Chess <br/>
+
+        <select name="city">
+         <option value="Kolkata"> Kolkata</option>
+         <option value="Delhi"> Delhi</option>
+         <option value="Mumbai"> Mumbai</option>
+         <option value="Bangalore"> bangalore </option>
+         <option value="Outstation"> Outstation</option>
+        </select> <br/>
+        <textarea name="address" rows="6" cols="50">
+         Write your address....
+        </textarea>
+        <br/>
+         <input type="submit" name="submit" value="submit"/>
+      </form>
+ </body>
+</html>
